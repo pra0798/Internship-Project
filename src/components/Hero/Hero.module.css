@@ -1,0 +1,181 @@
+.hero {
+  width: 100%;
+  padding: 70px 0 0;
+  background-color: var(--white);
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 100px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+
+.title {
+  font-size: 60px;
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--dark);
+  margin: 0;
+}
+
+.description {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--dark);
+  margin: 0;
+}
+
+.ctaButton {
+  padding: 20px 35px;
+  background-color: var(--dark);
+  border: none;
+  border-radius: 14px;
+  font-size: 20px;
+  font-weight: 400;
+  color: var(--white);
+  cursor: pointer;
+  align-self: flex-start;
+  transition: all 0.3s ease;
+}
+
+.ctaButton:hover {
+  background-color: var(--primary-green);
+  color: var(--dark);
+}
+
+.illustration {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.illustrationPlaceholder {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+}
+
+.brands {
+  width: 100%;
+  padding: 70px 0;
+  background-color: var(--white);
+}
+
+.brandsContainer {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 100px;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 60px;
+  align-items: center;
+}
+
+.brandLogo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  filter: grayscale(100%);
+  opacity: 0.6;
+  transition: all 0.3s ease;
+}
+
+.brandLogo:hover {
+  filter: grayscale(0%);
+  opacity: 1;
+}
+
+.brandLogo span {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--dark);
+}
+
+/* Tablet Styles */
+@media (max-width: 1199px) {
+  .container {
+    padding: 0 60px;
+    gap: 30px;
+  }
+
+  .title {
+    font-size: 48px;
+  }
+
+  .description {
+    font-size: 18px;
+  }
+
+  .ctaButton {
+    padding: 18px 32px;
+    font-size: 18px;
+  }
+
+  .brandsContainer {
+    padding: 0 60px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+  }
+
+  .brandLogo span {
+    font-size: 24px;
+  }
+}
+
+/* Mobile Styles */
+@media (max-width: 767px) {
+  .hero {
+    padding: 40px 0 0;
+  }
+
+  .container {
+    padding: 0 20px;
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .content {
+    gap: 25px;
+  }
+
+  .title {
+    font-size: 36px;
+  }
+
+  .description {
+    font-size: 16px;
+  }
+
+  .ctaButton {
+    padding: 16px 28px;
+    font-size: 16px;
+    width: 100%;
+  }
+
+  .brands {
+    padding: 40px 0;
+  }
+
+  .brandsContainer {
+    padding: 0 20px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+
+  .brandLogo span {
+    font-size: 20px;
+  }
+}

@@ -1,0 +1,296 @@
+.footer {
+  width: 100%;
+  background-color: var(--dark);
+  padding: 0;
+  margin-top: 140px;
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 100px;
+  position: relative;
+}
+
+.newsletter {
+  background-color: var(--light-gray);
+  border-radius: 45px 45px 0 0;
+  padding: 58px 60px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 40px;
+  position: relative;
+  top: -70px;
+  margin-bottom: -70px;
+}
+
+.newsletterContent {
+  flex: 1;
+}
+
+.newsletterTitle {
+  font-size: 30px;
+  font-weight: 500;
+  color: var(--dark);
+  margin: 0 0 20px 0;
+}
+
+.newsletterDescription {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--dark);
+  margin: 0 0 8px 0;
+}
+
+.newsletterForm {
+  display: flex;
+  gap: 20px;
+  flex: 1;
+}
+
+.emailInput {
+  flex: 1;
+  padding: 22px 35px;
+  border: 1px solid var(--dark);
+  border-radius: 14px;
+  font-size: 18px;
+  font-weight: 400;
+  background-color: var(--white);
+  color: var(--dark);
+}
+
+.emailInput::placeholder {
+  color: #999;
+}
+
+.subscribeButton {
+  padding: 20px 35px;
+  background-color: var(--primary-green);
+  border: none;
+  border-radius: 14px;
+  font-size: 20px;
+  font-weight: 400;
+  color: var(--dark);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+}
+
+.subscribeButton:hover {
+  background-color: #A3E85C;
+  transform: translateY(-2px);
+}
+
+.footerMain {
+  padding: 50px 0 50px;
+}
+
+.footerTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding-bottom: 50px;
+  border-bottom: 1px solid var(--white);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logoText {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--white);
+}
+
+.footerNav {
+  display: flex;
+  gap: 40px;
+}
+
+.footerNav a {
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--white);
+  text-decoration: none;
+  text-decoration: underline;
+  transition: color 0.3s ease;
+}
+
+.footerNav a:hover {
+  color: var(--primary-green);
+}
+
+.social {
+  display: flex;
+  gap: 20px;
+}
+
+.socialLink {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.3s ease;
+}
+
+.socialLink:hover {
+  opacity: 0.7;
+}
+
+.footerBottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 50px;
+}
+
+.copyright p {
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--white);
+  margin: 0;
+}
+
+.legal a {
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--white);
+  text-decoration: underline;
+  transition: color 0.3s ease;
+}
+
+.legal a:hover {
+  color: var(--primary-green);
+}
+
+/* Tablet Styles */
+@media (max-width: 1199px) {
+  .container {
+    padding: 0 60px;
+  }
+
+  .newsletter {
+    padding: 50px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .newsletterTitle {
+    font-size: 26px;
+  }
+
+  .newsletterDescription {
+    font-size: 16px;
+  }
+
+  .newsletterForm {
+    width: 100%;
+  }
+
+  .footerNav {
+    gap: 30px;
+  }
+
+  .footerNav a {
+    font-size: 16px;
+  }
+
+  .copyright p,
+  .legal a {
+    font-size: 16px;
+  }
+}
+
+/* Mobile Styles */
+@media (max-width: 767px) {
+  .footer {
+    margin-top: 80px;
+  }
+
+  .container {
+    padding: 0 20px;
+  }
+
+  .newsletter {
+    padding: 40px 30px;
+    border-radius: 30px 30px 0 0;
+    top: -50px;
+    margin-bottom: -50px;
+  }
+
+  .newsletterTitle {
+    font-size: 24px;
+  }
+
+  .newsletterDescription {
+    font-size: 16px;
+  }
+
+  .newsletterForm {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .emailInput {
+    padding: 18px 25px;
+    font-size: 16px;
+  }
+
+  .subscribeButton {
+    padding: 18px 25px;
+    font-size: 18px;
+    width: 100%;
+  }
+
+  .footerMain {
+    padding: 40px 0;
+  }
+
+  .footerTop {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+    padding-bottom: 30px;
+  }
+
+  .logoText {
+    font-size: 24px;
+  }
+
+  .footerNav {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .footerNav a {
+    font-size: 16px;
+  }
+
+  .social {
+    gap: 15px;
+  }
+
+  .footerBottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    padding-top: 30px;
+  }
+
+  .copyright p,
+  .legal a {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,379 @@
+.styleGuide {
+  min-height: 100vh;
+  background-color: var(--white);
+  padding: 40px 0 80px;
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 100px;
+}
+
+.backButton {
+  padding: 15px 30px;
+  background-color: var(--dark);
+  color: var(--white);
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-bottom: 40px;
+  transition: all 0.3s ease;
+}
+
+.backButton:hover {
+  background-color: var(--primary-green);
+  color: var(--dark);
+}
+
+.pageTitle {
+  font-size: 60px;
+  font-weight: 700;
+  color: var(--dark);
+  margin: 0 0 80px 0;
+}
+
+.section {
+  margin-bottom: 100px;
+}
+
+.sectionHeader {
+  margin-bottom: 60px;
+}
+
+.sectionTitle {
+  font-size: 40px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.highlight {
+  background-color: var(--primary-green);
+  padding: 8px 16px;
+  border-radius: 7px;
+}
+
+.categoryLabel {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--dark);
+  margin-bottom: 30px;
+  background-color: var(--primary-green);
+  padding: 12px 20px;
+  border-radius: 10px;
+  display: inline-block;
+}
+
+/* Typography Styles */
+.typographyGrid {
+  display: grid;
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+.typeItem {
+  border: 2px solid var(--light-gray);
+  border-radius: 20px;
+  padding: 40px;
+  background-color: var(--white);
+}
+
+.typeLabel {
+  font-size: 16px;
+  font-weight: 600;
+  color: #666;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.h1Desktop {
+  font-size: 60px;
+  font-weight: 500;
+  color: var(--dark);
+  margin: 0 0 20px 0;
+  line-height: 1.2;
+}
+
+.h1Mobile {
+  font-size: 43px;
+  font-weight: 500;
+  color: var(--dark);
+  margin: 0 0 20px 0;
+  line-height: 1.2;
+}
+
+.typeSpecs {
+  font-size: 18px;
+  color: #999;
+  font-weight: 500;
+}
+
+/* Colors Styles */
+.colorsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.colorCard {
+  border: 2px solid var(--light-gray);
+  border-radius: 20px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.colorCard:hover {
+  transform: translateY(-5px);
+}
+
+.colorSwatch {
+  width: 100%;
+  height: 200px;
+}
+
+.colorInfo {
+  padding: 30px;
+  background-color: var(--white);
+}
+
+.colorName {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--dark);
+  margin-bottom: 10px;
+}
+
+.colorCode {
+  font-size: 20px;
+  font-weight: 500;
+  color: #666;
+  font-family: 'Courier New', monospace;
+}
+
+/* Illustrations Styles */
+.illustrationsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.illustrationCard {
+  border: 2px solid var(--light-gray);
+  border-radius: 20px;
+  padding: 20px;
+  background-color: var(--white);
+  transition: transform 0.3s ease;
+}
+
+.illustrationCard:hover {
+  transform: translateY(-5px);
+}
+
+.illustrationPlaceholder {
+  width: 100%;
+  aspect-ratio: 1;
+}
+
+/* Buttons Styles */
+.buttonsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.buttonExample {
+  border: 2px solid var(--light-gray);
+  border-radius: 20px;
+  padding: 40px;
+  background-color: var(--white);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.buttonLabel {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--dark);
+}
+
+.primaryButton {
+  padding: 20px 40px;
+  background-color: var(--dark);
+  color: var(--white);
+  border: none;
+  border-radius: 14px;
+  font-size: 20px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.primaryButton:hover {
+  background-color: var(--primary-green);
+  color: var(--dark);
+}
+
+.secondaryButton {
+  padding: 20px 40px;
+  background-color: var(--primary-green);
+  color: var(--dark);
+  border: none;
+  border-radius: 14px;
+  font-size: 20px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.secondaryButton:hover {
+  background-color: #A3E85C;
+}
+
+.outlineButton {
+  padding: 20px 40px;
+  background-color: transparent;
+  color: var(--dark);
+  border: 2px solid var(--dark);
+  border-radius: 14px;
+  font-size: 20px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.outlineButton:hover {
+  background-color: var(--dark);
+  color: var(--white);
+}
+
+/* Tablet Styles */
+@media (max-width: 1199px) {
+  .container {
+    padding: 0 60px;
+  }
+
+  .pageTitle {
+    font-size: 48px;
+    margin-bottom: 60px;
+  }
+
+  .sectionTitle {
+    font-size: 36px;
+  }
+
+  .colorsGrid,
+  .illustrationsGrid,
+  .buttonsGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+
+  .h1Desktop {
+    font-size: 48px;
+  }
+
+  .h1Mobile {
+    font-size: 36px;
+  }
+}
+
+/* Mobile Styles */
+@media (max-width: 767px) {
+  .styleGuide {
+    padding: 30px 0 60px;
+  }
+
+  .container {
+    padding: 0 20px;
+  }
+
+  .backButton {
+    padding: 12px 24px;
+    font-size: 16px;
+    margin-bottom: 30px;
+  }
+
+  .pageTitle {
+    font-size: 36px;
+    margin-bottom: 40px;
+  }
+
+  .section {
+    margin-bottom: 60px;
+  }
+
+  .sectionHeader {
+    margin-bottom: 40px;
+  }
+
+  .sectionTitle {
+    font-size: 28px;
+  }
+
+  .categoryLabel {
+    font-size: 20px;
+    padding: 10px 16px;
+    margin-bottom: 20px;
+  }
+
+  .typeItem {
+    padding: 30px;
+  }
+
+  .h1Desktop {
+    font-size: 36px;
+  }
+
+  .h1Mobile {
+    font-size: 28px;
+  }
+
+  .typeSpecs {
+    font-size: 16px;
+  }
+
+  .colorsGrid,
+  .illustrationsGrid,
+  .buttonsGrid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .colorSwatch {
+    height: 150px;
+  }
+
+  .colorInfo {
+    padding: 20px;
+  }
+
+  .colorName {
+    font-size: 20px;
+  }
+
+  .colorCode {
+    font-size: 18px;
+  }
+
+  .buttonExample {
+    padding: 30px;
+    gap: 20px;
+  }
+
+  .buttonLabel {
+    font-size: 16px;
+  }
+
+  .primaryButton,
+  .secondaryButton,
+  .outlineButton {
+    padding: 16px 32px;
+    font-size: 18px;
+    width: 100%;
+  }
+}
